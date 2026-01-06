@@ -1,0 +1,100 @@
+﻿@model IEnumerable<RSS.Business.Models.OfferModel>
+
+@{
+    ViewData["Title"] = "All Offers";
+}
+
+<div class="container my-4">
+
+    <!-- Header -->
+    <div class="text-center mb-4">
+        <h3 class="fw-bold text-primary">🚗 Available Ride Offers</h3>
+        <p class="text-muted">Find a ride partner for your journey</p>
+    </div>
+
+    <!-- Search Card -->
+    <div class="card shadow-sm border-0 rounded-4 mb-4">
+        <div class="card-body p-4">
+            <form asp-action="GetAllOffers" method="get">
+                <div class="row g-3 align-items-end">
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold">From City</label>
+                        <input type="text" name="fromCity" class="form-control" placeholder="Enter starting city" />
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label fw-semibold">To City</label>
+                        <input type="text" name="toCity" class="form-control" placeholder="Enter destination city" />
+                    </div>
+
+                    <div class="col-md-4 d-grid">
+                        <button type="submit" class="btn btn-success rounded-pill">
+                            🔍 Search Offers
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Offers Table -->
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4">
+
+            @if (!Model.Any(m => m.Status == "Active"))
+            {
+                <div class="text-center text-muted py-5">
+                    <h5>No active offers found</h5>
+                    <p>Try searching different cities 🚀</p>
+                </div>
+            }
+            else
+            {
+                <div class="table-responsive">
+                    <table class="table table-hover align-middle">
+                        <thead class="table-light">
+                            <tr>
+                                <th>From</th>
+                                <th>To</th>
+                                <th>Departure</th>
+                                <th>Cost</th>
+                                <th>Status</th>
+                                <th class="text-center">Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            @foreach (var item in Model.Where(o => o.Status == "Active"))
+                            {
+                                <tr>
+                                    <td>@item.FromCity</td>
+                                    <td>@item.ToCity</td>
+                                    <td>@item.DepartureDateTime</td>
+                                    <td>
+                                        <span class="badge bg-info text-dark">
+                                            Rs. @item.Cost
+                                        </span>
+                                    </td>
+                                    <td>
+                                        <span class="badge bg-success px-3 py-2">
+                                            Active
+                                        </span>
+                                    </td>
+                                    <td class="text-center">
+                                        <a asp-action="Details"
+                                           asp-route-id="@item.Id"
+                                           class="btn btn-sm btn-outline-primary">
+                                            View Details
+                                        </a>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+
+        </div>
+    </div>
+
+</div>

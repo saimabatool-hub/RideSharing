@@ -1,0 +1,77 @@
+﻿@model IEnumerable<RSS.Business.Models.RequestModel>
+
+@{
+    ViewData["Title"] = "My Requests";
+}
+
+<div class="container my-4">
+
+    <!-- Header -->
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h3 class="fw-bold text-primary mb-0">📋 My Requests</h3>
+            <small class="text-muted">Manage your ride requests</small>
+        </div>
+
+        <a asp-action="Create" class="btn btn-success rounded-pill px-4">
+            + Create Request
+        </a>
+    </div>
+
+    <!-- Requests Table -->
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-body p-4">
+
+            <div class="table-responsive">
+                <table class="table table-hover align-middle">
+                    <thead class="table-light">
+                        <tr>
+                            <th>From</th>
+                            <th>To</th>
+                            <th>Departure</th>
+                            <th>Fare</th>
+                            <th>Status</th>
+                            <th class="text-center">Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-semibold">@item.FromCity</td>
+                                <td>@item.ToCity</td>
+                                <td>@item.DepartureDateTime</td>
+                                <td>Rs. @item.Fare</td>
+                                <td>
+                                    @if (item.Status == "Active")
+                                    {
+                                        <span class="badge bg-success px-3 py-2">Active</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-danger px-3 py-2">Inactive</span>
+                                    }
+                                </td>
+                                <td class="text-center">
+                                    <a asp-action="Edit" asp-route-id="@item.Id"
+                                       class="btn btn-sm btn-outline-success rounded-pill me-2">
+                                        Edit
+                                    </a>
+
+                                    <a asp-action="Delete" asp-route-id="@item.Id"
+                                       class="btn btn-sm btn-outline-danger rounded-pill">
+                                        Delete
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+</div>

@@ -1,0 +1,197 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"] - RideSharingSpot</title>
+
+    <!-- TAB ICON -->
+    <link rel="icon" type="image/x-icon" href="~/images/favicon.ico" />
+
+    <!-- META (Accessibility / SEO) -->
+    <meta name="description" content="Ride Sharing System for easy, safe and affordable travel" />
+
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/RSS.WebApp.styles.css" asp-append-version="true" />
+</head>
+
+<body id="top">
+
+    <!-- ================= HEADER / NAVBAR ================= -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom shadow-sm">
+            <div class="container-fluid">
+
+                <!-- LOGO -->
+                <a class="navbar-brand fw-bold" asp-controller="Home" asp-action="Index">
+                    🚗 RideSharingSpot
+                </a>
+
+
+                <!-- TOGGLER -->
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- NAV LINKS -->
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <!-- LEFT MENU -->
+                    <ul class="navbar-nav me-auto ms-3">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle fw-semibold"
+                               role="button"
+                               data-bs-toggle="dropdown">
+                                Find Ride Partner
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item"
+                                       asp-controller="Request"
+                                       asp-action="GetAllRequests">
+                                        🚕 All Requests
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item"
+                                       asp-controller="Offer"
+                                       asp-action="GetAllOffers">
+                                        🚙 All Offers
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+
+                    <!-- RIGHT AUTH BUTTONS -->
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            <li class="nav-item me-2">
+                                <span class="btn btn-success btn-sm">
+                                    Welcome @User.Identity.Name
+                                </span>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="btn btn-danger btn-sm"
+                                   asp-controller="Account"
+                                   asp-action="LogOut">
+                                    Logout
+                                </a>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item me-2">
+                                <a class="btn btn-success btn-sm"
+                                   asp-controller="Account"
+                                   asp-action="LogIn">
+                                    Login
+                                </a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="btn btn-outline-light btn-sm"
+                                   asp-controller="Account"
+                                   asp-action="SignUp">
+                                    Register
+                                </a>
+                            </li>
+                        }
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= MAIN LAYOUT ================= -->
+    <div class="layout">
+
+        <!-- LEFT NAVIGATION -->
+        <!-- LEFT MENU TOGGLE BUTTON -->
+        <button id="menuToggle"
+                class="menu-toggle"
+                aria-label="Toggle Menu">
+            ☰
+        </button>
+
+        <!-- LEFT NAVIGATION SIDEBAR -->
+        <aside id="sidebar"
+               class="sidebar-left"
+               role="navigation"
+               aria-label="Left Navigation Menu">
+
+            <button id="closeMenu"
+                    class="close-menu"
+                    aria-label="Close Menu">
+                ✖
+            </button>
+
+            <a asp-controller="Home" asp-action="Index">🏠 Home</a>
+            <a asp-controller="Offer" asp-action="Create">➕ Offer Ride</a>
+            <a asp-controller="Request" asp-action="Create">📍 Request Ride</a>
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main role="main" aria-label="Main Content">
+            @RenderBody()
+        </main>
+
+        <!-- RIGHT ADVERTISEMENT -->
+        <aside class="sidebar-right"
+               role="complementary"
+               aria-label="Advertisement Section">
+            <a href="https://www.indrive.com"
+               target="_blank"
+               rel="noopener noreferrer">
+            <img src="~/imgs/ad-image.webp"
+                 alt="Advertisement banner"
+                 class="img-fluid rounded" />
+            </a>
+            <p class="mt-2 text-center">
+                Advertise your service here
+            </p>
+        </aside>
+
+    </div>
+
+    <!-- ================= SCROLL BUTTONS ================= -->
+    <a href="#top"
+       class="scroll-btn scroll-up"
+       aria-label="Scroll to top">⬆</a>
+
+    <a href="#bottom"
+       class="scroll-btn scroll-down"
+       aria-label="Scroll to bottom">⬇</a>
+
+    <!-- ================= FOOTER ================= -->
+    <footer id="bottom" class="py-3 mt-auto">
+        <div class="container text-center">
+            <small>
+                &copy; 2025 - RideSharingSpot |
+                <a href=" https://www.facebook.com/yourpage">Facebook</a> |
+                <a href=" https://www.instagram.com/yourprofile">Instagram</a> |
+                <a href=" https://twitter.com/yourprofile">Twitter</a>
+            </small>
+        </div>
+    </footer>
+
+    <!-- ================= SCRIPTS ================= -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+
+</body>
+</html>

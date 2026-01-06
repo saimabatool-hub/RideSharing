@@ -1,0 +1,95 @@
+﻿@model dynamic
+
+@{
+    ViewData["Title"] = "Offer Details";
+}
+
+<div class="row justify-content-center my-4">
+    <div class="col-md-10 col-lg-8">
+
+        <!-- Offer Details Card -->
+        <div class="card shadow-lg border-0 rounded-4 mb-4">
+            <div class="card-body p-4">
+
+                <h4 class="fw-bold text-primary mb-3">
+                    🚗 Ride Offer Details
+                </h4>
+
+                <div class="row mb-2">
+                    <div class="col-sm-4 fw-semibold text-muted">From City</div>
+                    <div class="col-sm-8">@Model.dt.FromCity</div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-sm-4 fw-semibold text-muted">To City</div>
+                    <div class="col-sm-8">@Model.dt.ToCity</div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-sm-4 fw-semibold text-muted">Departure Date & Time</div>
+                    <div class="col-sm-8">
+                        @Model.dt.DepartureDateTime
+                    </div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-sm-4 fw-semibold text-muted">Fare</div>
+                    <div class="col-sm-8">
+                        <span class="badge bg-info text-dark fs-6">
+                            Rs. @Model.dt.Cost
+                        </span>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-sm-4 fw-semibold text-muted">Status</div>
+                    <div class="col-sm-8">
+                        <span class="badge bg-success px-3 py-2">
+                            @Model.dt.Status
+                        </span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Person Details Card -->
+        <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-body p-4">
+
+                <h4 class="fw-bold text-primary mb-3">
+                    👤 Person Details
+                </h4>
+
+                <div class="row mb-2">
+                    <div class="col-sm-4 fw-semibold text-muted">Full Name</div>
+                    <div class="col-sm-8">@Model.dr.FullName</div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-sm-4 fw-semibold text-muted">Gender</div>
+                    <div class="col-sm-8">@Model.dr.Gender</div>
+                </div>
+
+                <div class="row mb-2">
+                    <div class="col-sm-4 fw-semibold text-muted">Contact Number</div>
+                    <div class="col-sm-8">@Model.dr.Number</div>
+                </div>
+
+                <div class="row">
+                    <div class="col-sm-4 fw-semibold text-muted">CNIC Number</div>
+                    <div class="col-sm-8">@Model.dr.CNIC</div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Back Button -->
+        <div class="text-center mt-4">
+            <a asp-action="GetAllOffers" class="btn btn-outline-primary rounded-pill px-4">
+                ← Back to Offers
+            </a>
+        </div>
+
+    </div>
+</div>

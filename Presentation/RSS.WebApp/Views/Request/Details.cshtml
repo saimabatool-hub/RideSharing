@@ -1,0 +1,104 @@
+﻿@model dynamic
+
+@{
+    ViewData["Title"] = "Request Details";
+}
+
+<div class="container my-4">
+
+    <!-- Header -->
+    <div class="text-center mb-4">
+        <h3 class="fw-bold text-primary">📝 Request Details</h3>
+        <p class="text-muted">Complete ride request information</p>
+    </div>
+
+    <!-- Request Details Card -->
+    <div class="card shadow-lg border-0 rounded-4 mb-4">
+        <div class="card-body p-4">
+
+            <h5 class="fw-bold text-secondary mb-3">🚗 Ride Information</h5>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">From City</p>
+                    <p class="text-muted">@Model.dt.FromCity</p>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">To City</p>
+                    <p class="text-muted">@Model.dt.ToCity</p>
+                </div>
+            </div>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">Departure Date & Time</p>
+                    <p class="text-muted">@Model.dt.DepartureDateTime</p>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">Fare</p>
+                    <span class="badge bg-info text-dark fs-6">
+                        Rs. @Model.dt.Fare
+                    </span>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">Status</p>
+                    @if (Model.dt.Status == "Active")
+                    {
+                        <span class="badge bg-success px-3 py-2">Active</span>
+                    }
+                    else
+                    {
+                        <span class="badge bg-danger px-3 py-2">Inactive</span>
+                    }
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Person Details Card -->
+    <div class="card shadow-lg border-0 rounded-4 mb-4">
+        <div class="card-body p-4">
+
+            <h5 class="fw-bold text-secondary mb-3">👤 Person Information</h5>
+
+            <div class="row mb-3">
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">Full Name</p>
+                    <p class="text-muted">@Model.dr.FullName</p>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">Gender</p>
+                    <p class="text-muted">@Model.dr.Gender</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">Contact Number</p>
+                    <p class="text-muted">@Model.dr.Number</p>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="mb-1 fw-semibold">CNIC Number</p>
+                    <p class="text-muted">@Model.dr.CNIC</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Back Button -->
+    <div class="text-center">
+        <a asp-action="GetAllRequests" class="btn btn-outline-secondary rounded-pill px-4">
+            ← Back to Requests
+        </a>
+    </div>
+
+</div>

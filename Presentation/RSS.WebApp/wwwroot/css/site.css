@@ -1,0 +1,293 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+/* ===============================
+   GLOBAL ACCESSIBILITY
+================================ */
+a:focus,
+button:focus,
+input:focus {
+    outline: 2px solid #0d6efd;
+}
+
+/* ===============================
+   TOP NAV SEARCH BAR
+================================ */
+.search-box input {
+    width: 40px;
+    padding: 6px 10px;
+    border-radius: 20px;
+    border: 1px solid #ced4da;
+    transition: width 0.4s ease;
+}
+
+    .search-box input:focus {
+        width: 220px;
+    }
+
+/* ===============================
+   PAGE LAYOUT (LEFT + MAIN + RIGHT)
+================================ */
+.layout {
+    display: flex;
+    min-height: calc(100vh - 70px);
+}
+
+/* LEFT SIDEBAR */
+.sidebar-left {
+    width: 200px;
+    background-color: #f1f5f9;
+    padding: 20px;
+    border-right: 1px solid #dee2e6;
+}
+
+    .sidebar-left a {
+        display: block;
+        margin-bottom: 12px;
+        color: #212529;
+        font-weight: 500;
+        text-decoration: none;
+    }
+
+        .sidebar-left a:hover {
+            color: #0d6efd;
+        }
+
+/* RIGHT ADVERTISEMENT */
+.sidebar-right {
+    width: 200px;
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-left: 1px solid #dee2e6;
+    text-align: center;
+}
+
+    .sidebar-right img {
+        width: 100%;
+        border-radius: 8px;
+    }
+
+/* MAIN CONTENT */
+main {
+    flex: 1;
+    padding: 25px;
+    background-color: #ffffff;
+}
+
+/* ===============================
+   SCROLL UP / DOWN BUTTONS
+================================ */
+.scroll-btn {
+    position: fixed;
+    right: 20px;
+    background-color: #0d6efd;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 50%;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.scroll-up {
+    bottom: 90px;
+}
+
+.scroll-down {
+    bottom: 30px;
+}
+
+/* ===============================
+   FOOTER SOCIAL LINKS
+================================ */
+footer a {
+    margin: 0 8px;
+    font-weight: 500;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+@media (max-width: 768px) {
+
+    .sidebar-left,
+    .sidebar-right {
+        display: none;
+    }
+
+    .search-box input:focus {
+        width: 160px;
+    }
+
+    .layout {
+        flex-direction: column;
+    }
+}
+/* ================= HOME PAGE STYLES ================= */
+
+.hero-section {
+    min-height: 90vh;
+    background: linear-gradient(to right, #f8f9fa, #ffffff);
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-subtitle {
+    font-size: 1.1rem;
+    color: #555;
+}
+
+.hero-img {
+    max-height: 420px;
+}
+
+.car-animation {
+    animation: carMove 3s ease-in-out infinite alternate;
+}
+
+@keyframes carMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(20px);
+    }
+}
+
+.scroll-animate {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+    .scroll-animate.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+/* Search Bar */
+#search input {
+    border-radius: 25px;
+}
+
+/* Hover Image */
+.hover-img {
+    transition: transform 0.4s ease;
+}
+
+    .hover-img:hover {
+        transform: scale(1.05);
+    }
+
+/* Scroll To Top Button */
+#scrollTopBtn {
+    display: none;
+    z-index: 999;
+}
+/* Password eye icon */
+.password-toggle {
+    cursor: pointer;
+    font-size: 1.1rem;
+    opacity: 0.7;
+}
+
+    .password-toggle:hover {
+        opacity: 1;
+    }
+/* ================= SIGNUP PAGE STYLES ================= */
+
+/* Eye icon hover */
+form span[onclick] {
+    font-size: 1.1rem;
+    opacity: 0.7;
+}
+
+    form span[onclick]:hover {
+        opacity: 1;
+    }
+
+/* Validation messages */
+.text-danger {
+    font-size: 0.85rem;
+}
+
+/* CAPTCHA spacing */
+.form-check-label {
+    cursor: pointer;
+}
+/* ================= LEFT SIDEBAR MENU ================= */
+
+.menu-toggle {
+    position: fixed;
+    top: 80px;
+    left: 10px;
+    z-index: 1100;
+    background-color: #198754;
+    color: white;
+    border: none;
+    padding: 10px 14px;
+    font-size: 20px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Sidebar hidden by default */
+.sidebar-left {
+    position: fixed;
+    top: 0;
+    left: -260px;
+    width: 250px;
+    height: 100%;
+    background-color: #ffffff;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.15);
+    padding-top: 80px;
+    transition: left 0.3s ease;
+    z-index: 1200;
+}
+
+    /* Sidebar active */
+    .sidebar-left.active {
+        left: 0;
+    }
+
+    /* Sidebar links */
+    .sidebar-left a {
+        display: block;
+        padding: 12px 20px;
+        color: #333;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+        .sidebar-left a:hover {
+            background-color: #f1f1f1;
+        }
+
+/* Close button */
+.close-menu {
+    position: absolute;
+    top: 20px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}

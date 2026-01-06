@@ -1,0 +1,97 @@
+﻿@model RSS.Business.Models.OfferModel
+
+@{
+    ViewData["Title"] = "Edit Offer";
+}
+
+<div class="row justify-content-center align-items-center" style="min-height: 85vh;">
+    <div class="col-md-7 col-lg-6">
+        <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-body p-4">
+
+                <!-- Title -->
+                <div class="text-center mb-4">
+                    <h3 class="fw-bold text-primary">Edit Ride Offer</h3>
+                    <p class="text-muted mb-0">
+                        Update your ride details
+                    </p>
+                </div>
+
+                <!-- Form -->
+                <form asp-action="Edit" method="post">
+
+                    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                    <input asp-for="Id" type="hidden" />
+                    <input asp-for="UserId" value="@ViewData["Id"]" type="hidden" />
+
+                    <!-- From & To City -->
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input asp-for="FromCity" class="form-control" placeholder="From City" />
+                                <label asp-for="FromCity">From City</label>
+                                <span asp-validation-for="FromCity" class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="form-floating mb-3">
+                                <input asp-for="ToCity" class="form-control" placeholder="To City" />
+                                <label asp-for="ToCity">To City</label>
+                                <span asp-validation-for="ToCity" class="text-danger"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Date & Time -->
+                    <div class="form-floating mb-3">
+                        <input asp-for="DepartureDateTime" type="datetime-local" class="form-control" />
+                        <label asp-for="DepartureDateTime">Departure Date & Time</label>
+                        <span asp-validation-for="DepartureDateTime" class="text-danger"></span>
+                    </div>
+
+                    <!-- Cost -->
+                    <div class="form-floating mb-3">
+                        <input asp-for="Cost" class="form-control" placeholder="Cost" />
+                        <label asp-for="Cost">Cost per Person</label>
+                        <span asp-validation-for="Cost" class="text-danger"></span>
+                    </div>
+
+                    <!-- Status -->
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold">Offer Status</label>
+                        @Html.DropDownListFor(
+                                 model => model.Status,
+                                 new SelectList(new[] { "Active", "Expired" }),
+                                 new { @class = "form-select" }
+                                 )
+                        @Html.ValidationMessageFor(model => model.Status, "", new { @class = "text-danger" })
+                    </div>
+
+                    <!-- Submit -->
+                    <div class="d-grid">
+                        <button type="submit" class="btn btn-success btn-lg rounded-pill">
+                            Update Offer
+                        </button>
+                    </div>
+
+                </form>
+
+                <!-- Back -->
+                <div class="text-center mt-4">
+                    <a asp-action="GetmyOffers" class="text-decoration-none fw-semibold">
+                        ← Back to My Offers
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

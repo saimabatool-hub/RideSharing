@@ -1,0 +1,59 @@
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.deps.json
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.dll
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.pdb
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.AssemblyReference.cache
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.GeneratedMSBuildEditorConfig.editorconfig
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfoInputs.cache
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfo.cs
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.CoreCompileInputs.cache
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.dll
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\refint\RSS.Business.Models.dll
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.pdb
+E:\BootCamp Contour Software\BootCamp-Contour-Software\Final Project\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\ref\RSS.Business.Models.dll
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.deps.json
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.dll
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.pdb
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.AssemblyReference.cache
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.GeneratedMSBuildEditorConfig.editorconfig
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfoInputs.cache
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfo.cs
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.CoreCompileInputs.cache
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.dll
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\refint\RSS.Business.Models.dll
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.pdb
+E:\BootCamp Contour Software\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\ref\RSS.Business.Models.dll
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.deps.json
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.dll
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.pdb
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.AssemblyReference.cache
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfoInputs.cache
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfo.cs
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.CoreCompileInputs.cache
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.dll
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\refint\RSS.Business.Models.dll
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.pdb
+C:\Users\shahfmuh\source\repos\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\ref\RSS.Business.Models.dll
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.deps.json
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.dll
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.pdb
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfoInputs.cache
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfo.cs
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.CoreCompileInputs.cache
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.dll
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\refint\RSS.Business.Models.dll
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.pdb
+C:\MyProjects\Ride-Sharing-System\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\ref\RSS.Business.Models.dll
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.deps.json
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.dll
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\bin\Debug\net6.0\RSS.Business.Models.pdb
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfoInputs.cache
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.AssemblyInfo.cs
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.csproj.CoreCompileInputs.cache
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.sourcelink.json
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.dll
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\refint\RSS.Business.Models.dll
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\RSS.Business.Models.pdb
+C:\Users\shahb\OneDrive\Desktop\ride_sharing_web\RideSharingSystem\BusinessServices\RSS.Business.Models\obj\Debug\net6.0\ref\RSS.Business.Models.dll
